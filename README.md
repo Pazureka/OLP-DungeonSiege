@@ -2,9 +2,16 @@
 
 **One Last Patch** for Dungeon Siege. One Last Patch is a project that revives old games.
 
-Runs **Dungeon Siege** (2002) and **Legends of Aranna** (2003) on Direct3D 9 instead of DirectDraw 7 / Direct3D 7, with resolutions up to 4K, a scalable interface and modern graphics options inside the game's own menu.
+Runs **Dungeon Siege** (2002) and **Legends of Aranna** (2003) on Direct3D 9 instead of DirectDraw 7 / Direct3D 7, with resolutions up to 4K, big performance gains, a scalable interface and modern graphics options inside the game's own menu.
 
 No game files are modified. The patch is a `ddraw.dll` that sits next to the game, plus one small resource file.
+
+## Screenshots
+<img width="1920" height="1080" alt="9738682367681232896_20261230193829_1" src="https://github.com/user-attachments/assets/080526cf-373b-4423-9ee5-86e609240ba4" />
+<img width="1920" height="1080" alt="9738682367681232896_20261230193840_1" src="https://github.com/user-attachments/assets/400190a4-efda-40ac-8aa7-2830bdbea14a" />
+<img width="1920" height="1080" alt="9738682367681232896_20261230193851_1" src="https://github.com/user-attachments/assets/47be933d-7266-4c94-9196-6bc0e69e019c" />
+<img width="1920" height="1080" alt="9738682367681232896_20261230193909_1" src="https://github.com/user-attachments/assets/edc0c755-a589-4ff0-aabb-acf8eaf434c1" />
+
 
 ## Supported versions
 
@@ -112,6 +119,8 @@ The options page and the bottom bar are generated from the files of your own gam
 Open an issue with your game version (GOG, Steam or retail), graphics card, and `OLP.log` and `OLP.old.log` from the game folder. If the game freezes, wait about 10 seconds before closing it, so the log can record where it is stuck. Try `PerformanceOptimizations=0` and `Direct3DExclusive=0` as well and say whether they change anything.
 ## Additional Info
 For enabling EAX sound option, use https://github.com/ThreeDeeJay/dsoal
+For better textures i recommend using https://www.nexusmods.com/dungeonsiege1/mods/44 (used on screenshots)
+
 ## Legal
 
 You need your own copy of the game. Dungeon Siege and Legends of Aranna belong to their respective owners; this is an unofficial fan project, not affiliated with or endorsed by them.
